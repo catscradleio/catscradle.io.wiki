@@ -1,4 +1,4 @@
-# Database Schema
+# Database Schema (Using Mongo)
 
 ## `users`
 | column name       | data type | details                   |
@@ -7,6 +7,7 @@
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
 | `cradles`         | string    | not null, indexed, unique |
+| `friends`         | array     | array of id's               |
 | `session_token`   | string    | not null, indexed, unique |
 
 + index on `username, unique: true`
