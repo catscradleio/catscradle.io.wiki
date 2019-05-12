@@ -9,6 +9,7 @@
 | `cradles`         | string    | not null, indexed, unique |
 | `friends`         | array     | array of id's               |
 | `session_token`   | string    | not null, indexed, unique |
+| `date`            | datetime  | not null                  |
 
 + index on `username, unique: true`
 + index on `email, unique: true`
@@ -17,6 +18,16 @@
 ## `cradle`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
-| `creator_id`         | integer   | not null, primary key     
+| `creator_id`         | integer   | not null, primary key    
+| `title`           | string    | 
+| `date`            | datetime  | not null                  |
+| `update`          | datetime  | not null                  |
+
++ index on `creator_id`
+
+
+
+
+
 
 
