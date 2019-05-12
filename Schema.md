@@ -6,8 +6,6 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
-| `cradles`         | array    | array of id's |
-| `friends`         | array     | array of id's               |
 | `session_token`   | string    | not null, indexed, unique |
 | `date`            | datetime  | not null                  |
 
