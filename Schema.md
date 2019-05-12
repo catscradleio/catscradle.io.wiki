@@ -6,7 +6,7 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
-| `cradles`         | string    | not null, indexed, unique |
+| `cradles`         | array    | array of id's |
 | `friends`         | array     | array of id's               |
 | `session_token`   | string    | not null, indexed, unique |
 | `date`            | datetime  | not null                  |
@@ -18,6 +18,7 @@
 ## `cradle`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
 | `creator_id`         | integer   | not null, primary key    
 | `title`           | string    | 
 | `date`            | datetime  | not null                  |
