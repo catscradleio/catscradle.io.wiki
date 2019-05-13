@@ -5,6 +5,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
+| `cradles`        | array    | array of cradle ids |
 | `email`           | string    | not null, indexed, unique |
 | `session_token`   | string    | not null, indexed, unique |
 | `date`            | datetime  | not null                  |
@@ -19,6 +20,7 @@
 | `id`              | integer   | not null, primary key     |
 | `creator_id`         | integer   | not null, primary key    
 | `title`           | string    | 
+| `steps`           | array    | sequence of steps to build|
 | `date`            | datetime  | not null                  |
 | `update`          | datetime  | not null                  |
 
