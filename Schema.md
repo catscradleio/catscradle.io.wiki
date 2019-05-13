@@ -9,8 +9,8 @@
 | `email`           | string    | not null, indexed, unique |
 | `session_token`   | string    | not null, indexed, unique |
 | `date`            | datetime  | not null                  |
-| `friends`         | array     | array of cradle ids       |
-| `cradle_likes`    | array     | array of user ids         |
+| `friends`         | array     | array of user ids         |
+| `cradle_likes`    | array     | array of cradle_ids       |
 
 + index on `username, unique: true`
 + index on `email, unique: true`
@@ -20,8 +20,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `creator_id`         | integer   | not null, primary key    
-| `title`           | string    | 
+| `creator_id`      | integer   | not null, primary key     |
+| `title`           | string    |                           |
 | `date`            | datetime  | not null                  |
 | `update`          | datetime  | not null                  |
 
