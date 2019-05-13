@@ -5,10 +5,12 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
-| `cradles`        | array    | array of cradle ids |
+| `cradles`         | array     | array of cradle ids       |
 | `email`           | string    | not null, indexed, unique |
 | `session_token`   | string    | not null, indexed, unique |
 | `date`            | datetime  | not null                  |
+| `friends`         | array     | array of cradle ids       |
+| `cradle_likes`    | array     | array of user ids         |
 
 + index on `username, unique: true`
 + index on `email, unique: true`
