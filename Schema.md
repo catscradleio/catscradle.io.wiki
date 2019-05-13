@@ -20,7 +20,7 @@
 | `id`              | integer   | not null, primary key     |
 | `creator_id`         | integer   | not null, primary key    
 | `title`           | string    | 
-| `steps`           | array    | sequence of steps to build|
+| `sequence`           | array    | sequence of steps to build|
 | `date`            | datetime  | not null                  |
 | `update`          | datetime  | not null                  |
 
